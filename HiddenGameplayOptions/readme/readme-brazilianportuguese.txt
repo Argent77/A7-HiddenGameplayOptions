@@ -371,7 +371,7 @@ Tradução pro Polonês: Cahir, Aristo
 
 Tradução pro Português Brasileiro: Nasher, Felipe
 
-Tradução pro Russo: Saigon1983, yota13, Austin87
+Tradução pro Russo: Saigon1983, yota13, Austin87, Vladimir Ognev
 
 Tradução pro Coreano: begaborn
 

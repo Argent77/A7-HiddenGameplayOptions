@@ -442,7 +442,7 @@ Polish translation: Cahir, Aristo
 
 Brazilian Portuguese translation: Nasher, Felipe
 
-Russian translation: Saigon1983, yota13, Austin87
+Russian translation: Saigon1983, yota13, Austin87, Vladimir Ognev
 
 Korean translation: begaborn
 
